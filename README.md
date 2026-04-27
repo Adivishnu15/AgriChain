@@ -18,3 +18,5 @@ Blockchain: Solana (Programs written in Rust/Anchor)
 Frontend: ReactJS (User Interface)
 
 Wallet Integration: Phantom
+
+Live On https://agric-chain.onrender.com
